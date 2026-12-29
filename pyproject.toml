@@ -24,3 +24,7 @@ dev = [
     "nox>=2026.12.24",
     "pytest>=9.2.0",
 ]
+
+[tool.uv.build-backend]
+module-name = "dockerfly"
+module-root = ""
